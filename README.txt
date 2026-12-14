@@ -7,13 +7,7 @@ hot-reload for live reloading for index.html
 build-pdf to convert typst to pdf
 
 TODO
-- Add ATS-Format Resume
-	- GIT LFS
-	- Redirect to PDF file for download or view in website
-	- Also to view Certificates
-
-- new phone number in index.html
-- remove "make it sound impressive as fresh graduate diploma" jargon (resume & index.html)
+- GIT LFS
 
 Favicons:
 https://favicon.io/favicon-converter/
