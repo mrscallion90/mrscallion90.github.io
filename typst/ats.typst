@@ -92,6 +92,20 @@ testing, IoT, Machine Learning and System Administration
   - Documented internet dependency as a known limitation of the web-based POS approach.
 - Worked in a team of 3 across the full stack: database design, backend logic, and frontend views.
 
+=
+
+#grid(
+  columns: (1fr, auto),
+  [*#link("https://github.com/mrscallion90/nixos-config")[NixOS Daily Driver Configuration Files] | Personal Project*], [September 2026 -- Current],
+)
+#v(0.4em)
+#set list(spacing: 0.4em, indent: 0em)
+
+- Manages a full personal Linux system declaratively (packages, services, boot, networking, audio, and locale) from a single reproducible configuration.
+- Structures the config into modular `system/` and `home-manager/` layers, separating system-level concerns from user-level dotfiles.
+- Uses Home Manager to declaratively configure a complete desktop environment, including Plasma, a custom window manager setup, Neovim, Helix, Kitty, Fish, Git, and LibreWolf.
+- Version-controlled with Git, enabling atomic rollbacks and consistent rebuilds of the full environment.
+
 //-----------------------------------------------------------
 = Certifications
 //-----------------------------------------------------------
