@@ -8,6 +8,7 @@ build-pdf to convert typst to pdf
 
 TODO
 - GIT LFS
+- resume ats and index.html, update cgpa to semester 4 from semester 3
 
 Favicons:
 https://favicon.io/favicon-converter/
