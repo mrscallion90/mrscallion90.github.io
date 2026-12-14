@@ -103,7 +103,7 @@ testing, IoT, Machine Learning and System Administration
 
 - Manages a full personal Linux system declaratively (packages, services, boot, networking, audio, and locale) from a single reproducible configuration.
 - Structures the config into modular `system/` and `home-manager/` layers, separating system-level concerns from user-level dotfiles.
-- Uses Home Manager to declaratively configure a complete desktop environment, including Plasma, a custom window manager setup, Neovim, Helix, Kitty, Fish, Git, and LibreWolf.
+- Uses Home Manager to declaratively configure a complete desktop environment, including Plasma, Neovim, Helix, Kitty, Fish, Git, and LibreWolf.
 - Version-controlled with Git, enabling atomic rollbacks and consistent rebuilds of the full environment.
 
 //-----------------------------------------------------------
