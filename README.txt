@@ -10,7 +10,6 @@ TODO
 - GIT LFS
 - resume ats and index.html, update cgpa to semester 4 from semester 3
 - resume ats and index.html, add references (phone number and name, like ur FYP supervisor or sumn or ur internship mentor)
-- resume ats, add ur portfolio website
 
 Favicons:
 https://favicon.io/favicon-converter/

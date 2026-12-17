@@ -103,8 +103,18 @@ testing, IoT, Machine Learning and System Administration
 
 - Manages a full personal Linux system declaratively (packages, services, boot, networking, audio, and locale) from a single reproducible configuration.
 - Structures the config into modular `system/` and `home-manager/` layers, separating system-level concerns from user-level dotfiles.
-- Uses Home Manager to declaratively configure a complete desktop environment, including Plasma, Neovim, Helix, Kitty, Fish, Git, and LibreWolf.
+- Uses Home Manager to declaratively configure a complete desktop environment, including KDE Plasma, Neovim, Kitty, Fish, Git, and LibreWolf.
 - Version-controlled with Git, enabling atomic rollbacks and consistent rebuilds of the full environment.
+
+#grid(
+  columns: (1fr, auto),
+  [*#link("https://github.com/mrscallion90/mrscallion90.github.io")[Portfolio Website] | Personal Project*], [August 2026 -- Current],
+)
+#v(0.4em)
+#set list(spacing: 0.4em, indent: 0em)
+
+- Basic Frontend Fundamentals demonstrated with PicoCSS
+- Simple one-file code, index.html (under ~300 LOC).
 
 //-----------------------------------------------------------
 = Certifications
