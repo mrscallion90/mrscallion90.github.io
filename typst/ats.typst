@@ -106,6 +106,8 @@ testing, IoT, Machine Learning and System Administration
 - Uses Home Manager to declaratively configure a complete desktop environment, including KDE Plasma, Neovim, Kitty, Fish, Git, and LibreWolf.
 - Version-controlled with Git, enabling atomic rollbacks and consistent rebuilds of the full environment.
 
+=
+
 #grid(
   columns: (1fr, auto),
   [*#link("https://github.com/mrscallion90/mrscallion90.github.io")[Portfolio Website] | Personal Project*], [August 2026 -- Current],
